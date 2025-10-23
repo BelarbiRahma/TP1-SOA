@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cinema>
+    <film id="F1">
+        <titre>Inception</titre>
+        <realisateur>Christopher Nolan</realisateur>
+        <annee>2010</annee>
+        <categorie>Science Fiction</categorie>
+        <note>8.8</note>
+    </film>
+    <film id="F2">
+        <titre>Interstellar</titre>
+        <realisateur>Christopher Nolan</realisateur>
+        <annee>2014</annee>
+        <categorie>Science Fiction</categorie>
+        <note>8.6</note>
+    </film>
+    <film id="F3">
+        <titre>Parasite</titre>
+        <realisateur>Bong Joon-ho</realisateur>
+        <annee>2019</annee>
+        <categorie>Thriller</categorie>
+        <note>8.5</note>
+    </film>
+</cinema>
